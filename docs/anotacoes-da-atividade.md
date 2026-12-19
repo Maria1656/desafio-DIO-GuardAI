@@ -1,8 +1,7 @@
 # Anotações da atividade GuardAI
 
-<ancestor-path></ancestor-path>
-<properties>
-{"title":"<b>DESAFIO FINAL - GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</b>"}
+
+"<b>DESAFIO FINAL - GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</b>"}
 </properties>
 <iconMetadata>null</iconMetadata>
 <content>
@@ -10,8 +9,6 @@ Neste Desafio de Projeto, você transforma o DIO Agent num mentor de cibersegura
 
 <toggle heading="h2">
 Conhecendo o DIO Agent
-
-<unknown url="(referência privada removida) alt="alias" />
 
 <b>Repositório Base do DIO Agent: </b>[https://github.com/digitalinnovationone/dio-agent](https://github.com/digitalinnovationone/dio-agent)
 
