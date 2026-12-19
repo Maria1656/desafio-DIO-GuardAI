@@ -1,8 +1,8 @@
 # GuardAI — Agente de mentoria em cibersegurança
 
-> Projeto baseado no [DIO Agent](https://github.com/digitalinnovationone/dio-agent), especializado em análise defensiva de vulnerabilidades e segurança de aplicações (AppSec).
+> Projeto inspirado no [DIO Agent](https://github.com/digitalinnovationone/dio-agent), com foco em análise defensiva de vulnerabilidades e segurança de aplicações (AppSec).
 
-O GuardAI adapta o DIO Agent para atuar como mentor de cibersegurança. A proposta é compreender o contexto, explicar riscos, orientar investigação autorizada e apoiar a validação de correções.
+O GuardAI foi organizado como um agente de mentoria em cibersegurança. A proposta é compreender o contexto, explicar riscos, orientar investigação autorizada e apoiar a validação de correções.
 
 ## Objetivos
 - Especializar o agente com a skill `vulnerability-analysis`.
@@ -11,16 +11,10 @@ O GuardAI adapta o DIO Agent para atuar como mentor de cibersegurança. A propos
 - Demonstrar SQL Injection em exemplo local e a correção com consulta parametrizada.
 - Documentar os cenários registrados durante a atividade.
 
-## Como funciona
-1. Entende o cenário e confirma autorização e escopo.
-2. Explica a vulnerabilidade e diferencia indícios de confirmação.
-3. Orienta investigação defensiva.
-4. Recomenda correções seguras.
-5. Propõe validação controlada.
-
-## Estrutura principal
+## Estrutura
 ```text
 AGENTS.md
+README.md
 agent/
   persona.md
   knowledge/
@@ -36,8 +30,10 @@ examples/
     test_login.py
 .agents/skills/coffee-traceability-mentor/
 docs/
+scripts/
 ```
-As demais skills e documentos originais do DIO Agent são preservados.
+
+Este repositório contém a configuração especializada e os exemplos documentados nesta atividade; não é uma cópia integral do repositório original do DIO Agent.
 
 ## Instalação e uso
 ```bash
@@ -67,4 +63,4 @@ No Windows, instale a skill global no diretório Gemini indicado executando `scr
 Use orientações de análise apenas em sistemas próprios ou com autorização explícita. Não versionar senhas, tokens, chaves privadas ou dados sensíveis. Confirme CVEs e referências MITRE ATT&CK em fontes oficiais.
 
 ## Créditos
-Projeto-base: [digitalinnovationone/dio-agent](https://github.com/digitalinnovationone/dio-agent).
+Projeto-base de referência: [digitalinnovationone/dio-agent](https://github.com/digitalinnovationone/dio-agent).
