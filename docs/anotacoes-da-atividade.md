@@ -1,9 +1,5 @@
 # Anotações da atividade GuardAI
 
-> Cópia das anotações da atividade para documentação versionada. Os links privados do Notion foram removidos. As quatro capturas de tela disponíveis foram copiadas para `docs/evidencias/`. Respostas geradas por IA são preservadas como registro histórico, não como prova de correção técnica.
-
-Here is the result of "fetch" for the Page with URL (referência privada removida) as of 2026-12-19T20:19:10.752Z:
-<page url="(referência privada removida)
 <ancestor-path></ancestor-path>
 <properties>
 {"title":"<b>DESAFIO FINAL - GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</b>"}
