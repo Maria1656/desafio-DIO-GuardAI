@@ -1,10 +1,9 @@
 # Anotações da atividade GuardAI
 
 
-"<b>DESAFIO FINAL - GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</b>"}
-</properties>
-<iconMetadata>null</iconMetadata>
-<content>
+<b>DESAFIO FINAL - GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</b>
+
+
 Neste Desafio de Projeto, você transforma o DIO Agent num mentor de cibersegurança, que analisa uma vulnerabilidade com você do jeito que um profissional de segurança faria. Você roda o agente no Hermes, testa com um login vulnerável a SQL Injection, corrige com consulta parametrizada e cria uma skill de análise de vulnerabilidades, com conhecimento de segurança e uma persona ajustada. São cinco Aulas, e o repositório do DIO Agent já vem pronto como base, então a especialização é feita só com arquivos em Markdown, sem treinar modelo. No fim, fica um repositório com o agente evoluído e prints da análise conduzida por ele.
 
 <toggle heading="h2">
