@@ -52,7 +52,7 @@ python -m unittest discover -s examples/sql-injection -p "test_*.py" -v
 O exemplo vulnerável é exclusivamente didático. Não o exponha em rede nem o utilize em produção.
 
 ## Evidências
-As anotações e capturas de tela originais da atividade estão no [Notion — Desafio Final GuardAI](https://app.notion.com/p/43b17a0ee40a80c79a89dd340852c340). Este repositório não afirma que testes não executados foram realizados.
+As anotações da atividade estão em [docs/anotacoes-da-atividade.md](docs/anotacoes-da-atividade.md), e as capturas de tela estão em [docs/evidencias/](docs/evidencias/). Os materiais foram copiados para este repositório; não é necessário acessar uma página externa. Este repositório não afirma que testes não executados foram realizados.
 
 ## Projeto bônus: rastreabilidade da cafeicultura
 A skill `coffee-traceability-mentor` em `.agents/skills/` é um complemento independente da atividade GuardAI. Ela apoia a aprendizagem sobre blockchain e rastreabilidade da cadeia produtiva do café. O documento de pesquisa não define ainda uma rede, linguagem ou arquitetura final; a skill orienta a avaliação de alternativas sem assumir essas decisões.
